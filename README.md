@@ -2,6 +2,15 @@
 
 Course research project: investigating whether simpler outcome rewards can replace CoRe's LLM-generated formal reward and whether visual-language feedback can remove privileged reward supervision.
 
+## Course project: Task 1 and Task 2
+
+| Task | What | Code and results | Report |
+|---|---|---|---|
+| Task 1 | Reproducing CoRe on its 7 MetaWorld tasks (3 seeds, 500k steps) and testing the robots on 100 new object layouts | [task1_core_reproduction](task1_core_reproduction/) | [PDF](reports/CoRe_Task1_Task2_Report.pdf), Sections 2–8 |
+| Task 2 | Our planning + RL method (AlphaZero-style search with CoRe's reward code and a learned critic), with and without CoRe's VLM reward | [task2_planning_rl](task2_planning_rl/) | [PDF](reports/CoRe_Task1_Task2_Report.pdf), Sections 9–10 |
+
+LaTeX source of the report: [reports/latex](reports/latex/). These folders are separate from the studies below.
+
 ## Research overview
 
 | Study | Question | Evidence |
