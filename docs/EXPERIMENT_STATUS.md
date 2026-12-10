@@ -6,9 +6,9 @@ The 200k reward-design and VLM outcome reports are imported unchanged from the p
 
 ## Extended 500k study
 
-The planned design contains 60 primary runs: 4 tasks × 5 methods × 3 seeds. Extra-seed and Kaggle duplicate execution definitions are retained for provenance; they are not automatically counted as independent primary results. Do not select duplicate runs based on performance.
+The completed design contains 60 primary runs: 4 tasks × 5 methods × 3 seeds. Extra-seed and Kaggle duplicate execution definitions are retained for provenance; they are not automatically counted as independent primary results. Do not select duplicate runs based on performance.
 
-Final results from active A100 and IIITD workspaces are not automatically available in this GitHub snapshot. Before reporting a final result, check the run's DONE marker, result.json training steps, seed, method and environment. Preserve evaluation logs, configurations and model checkpoints separately.
+All 60 primary runs are reported complete: 38 on A100 and 22 on IIITD. The [final result ledger](../experimentation/results/stage500k/seed_results.csv) and [summary](../experimentation/results/stage500k/README.md) use the server outputs supplied by the researcher. Raw result.json, DONE markers, evaluation logs and model checkpoints remain on the servers and are not independently verified in this repository. Preserve them separately. 500k learning curves are pending export. The 500k macro success is 66.7% for Outcome Sparse, 25.0% for adapted CoRe, 16.7% for RRM only, 83.3% for Env Dense, and 66.7% for Env Sparse. No real-VLM online preference pilot or corrected-CoRe result is claimed.
 
 ## Methodological controls
 

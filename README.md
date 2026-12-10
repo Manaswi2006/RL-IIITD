@@ -31,7 +31,19 @@ Qwen3-VL-8B-Instruct provides episode-level success verdicts from rendered image
 
 ### Study III: 500k comparison
 
-Planned matrix: four tasks (Button Press, Hammer, Dial Turn, Peg Insert), five methods (adapted CoRe, Outcome Sparse + RRM, RRM only, environment dense, environment sparse), three seeds each. This is 60 planned runs, not an assertion that every run is complete. The archived 200k and 500k studies must not be mixed as if they used identical budgets or software environments.
+Completed matrix: four tasks (Button Press, Hammer, Dial Turn, Peg Insert), five methods (adapted CoRe, Outcome Sparse + RRM, RRM only, environment dense, environment sparse), three seeds each. All 60 primary runs completed (38 A100, 22 IIITD; 30 million training steps). See the [500k results and interpretation](experimentation/results/stage500k/README.md), [all 60 seed results](experimentation/results/stage500k/seed_results.csv), and [seed averages](experimentation/results/stage500k/seed_averaged.csv). The archived 200k and 500k studies must not be mixed as if they used identical budgets or software environments.
+
+### Final 500k results
+
+| Method | Button | Hammer | Dial | Peg | Macro mean |
+|---|---:|---:|---:|---:|---:|
+| outcome_sparse | 100.0 ± 0.0 | 66.7 ± 57.7 | 100.0 ± 0.0 | 0.0 ± 0.0 | 66.7 |
+| core | 33.3 ± 57.7 | 33.3 ± 57.7 | 33.3 ± 57.7 | 0.0 ± 0.0 | 25.0 |
+| rrm_only | 33.3 ± 57.7 | 0.0 ± 0.0 | 33.3 ± 57.7 | 0.0 ± 0.0 | 16.7 |
+| env_dense | 100.0 ± 0.0 | 100.0 ± 0.0 | 33.3 ± 57.7 | 100.0 ± 0.0 | 83.3 |
+| env_sparse | 100.0 ± 0.0 | 66.7 ± 57.7 | 100.0 ± 0.0 | 0.0 ± 0.0 | 66.7 |
+
+Mean ± sample SD (%), three seeds per task/method. Outcome Sparse matches Env Sparse at final success; the added value of RRM remains unresolved. The 500k checkpoint curves are not yet archived here.
 
 ## Repository layout
 
